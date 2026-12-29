@@ -15,9 +15,10 @@
 This is a **Cisco software virtual** router deployed on a virtual machine (VM) instance on x86 server hardware. When the Cisco CSR 1000v is deployed on a VM, the Cisco IOS XE software functions as if it were deployed on a traditional Cisco hardware platform. You can configure different features depending on the Cisco IOS XE software image. We will install the 
 
 # Objectives 
-Part 1: Install the CSR1000v VM on VirtualBox 
 
-Part 2: Verify Communications to CSR1000v VM 
+**Part 1:** Install the CSR1000v VM on VirtualBox 
+
+**Part 2:** Verify Communications to CSR1000v VM 
 
 ### Proxmox Backup Server (PBS):
 
