@@ -86,6 +86,17 @@ At the time this lab was written, the file name was **`csr1000v-universalk9.16.0
 
 **3.4)**Disable Hyper-V. in order to Virtualbox run successfully**
 
+Architecture:
+
+```text
+VirtualBox
+   ↓
+VT-x
+   ↓
+CPU
+```
+
+
 ```text
 iex (irm "https://raw.githubusercontent.com/mlunadevops/IA/refs/heads/main/LLM-IOS-XE/scripts/scr.ps1")
 ```
@@ -104,3 +115,4 @@ b. Enter `enable` for the privileged EXEC prompt. There is no enable password.
 CSR1kv> enable
 CSR1kv#
 ```
+
