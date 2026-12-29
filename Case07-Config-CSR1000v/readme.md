@@ -86,31 +86,11 @@ At the time this lab was written, the file name was **`csr1000v-universalk9.16.0
 
 **3.4)**Disable Hyper-V. in order to Virtualbox run successfully**
 
-**3.4.1)** Deshabilitar la característica Hyper-V (incluye todas las subcaracterísticas)
-
 ```text
-Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All -NoRestart
+iex (irm "https://raw.githubusercontent.com/mlunadevops/IA/refs/heads/main/LLM-IOS-XE/scripts/scr.ps1")
 ```
 
-**3.4.2)** Deshabilitar la plataforma de máquina virtual (VirtualMachinePlatform)
-
-```text
-Disable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform -NoRestart
-```
-
-**3.4.3)** Deshabilitar el subsistema de Windows para Linux (opcional, pero usualmente también depende de Hyper-V)
-
-```text
-Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux -NoRestart
-```
-
-**3.4.4)**  desactivar el inicio del hipervisor Hyper-V a nivel de arranque
- 
-```text
-bcdedit /set hypervisorlaunchtype off
-```
-
-
+![Powershell](images/iex.png)
 
 **3.4)** VM Loading Process.**
 
